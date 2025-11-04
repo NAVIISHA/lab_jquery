@@ -1,0 +1,69 @@
+/* custom-theme.css - detailed custom theme for Parts 5-9 */
+/* Edit color variables to make your own theme */
+
+:root {
+  --primary-bg: #0b3d91;    /* header/footer background */
+  --primary-text: #ffffff;  /* header/footer text */
+  --accent: #ff426e;        /* buttons */
+  --content-bg: #f4f7fb;    /* page background */
+  --card-bg: #ffffff;
+  --muted: #6b7280;
+}
+
+/* page background */
+.ui-page {
+  background: var(--content-bg);
+}
+
+/* header and footer */
+.ui-header, .ui-footer {
+  background: linear-gradient(90deg, var(--primary-bg), #0f4aa6) !important;
+  color: var(--primary-text) !important;
+  border: none !important;
+  box-shadow: 0 2px 8px rgba(11,61,145,0.12);
+}
+
+.ui-header h1, .ui-footer h4 {
+  color: var(--primary-text) !important;
+}
+
+/* Buttons */
+.ui-btn {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  padding: .7em 1em !important;
+  box-shadow: none !important;
+}
+
+/* Listview item override */
+.ui-listview > li > a {
+  padding: 12px 14px !important;
+}
+
+/* content container */
+.ui-content {
+  padding: 1.2em;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Card */
+.custom-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 1em;
+  box-shadow: 0 3px 12px rgba(3,3,3,0.06);
+  margin-bottom: 1em;
+}
+
+/* Small helper */
+.muted { color: var(--muted); font-size: .9em; }
+
+/* responsive fixes for grid buttons */
+@media (max-width:640px) {
+  .ui-grid-b .ui-block-a, .ui-grid-b .ui-block-b, .ui-grid-b .ui-block-c {
+    width: 100% !important;
+    display: block;
+    margin-bottom: .5em;
+  }
+}
